@@ -28,12 +28,18 @@ if ENV == "PROD":
     sentry_sdk.init(
         dsn="https://478915eebf07672bfe0d1fba879c3217@o4507139041525760.ingest.de.sentry.io/4512292150378576",
         integrations=[
-            LoggingIntegration(capture_sentry_logs=True),
+            LoggingIntegration(event_level=logging.ERROR),  # v3 default None
             StarletteIntegration(),
             FastApiIntegration(),
         ],
         # auto integrations import every installed SDK (openai, genai, ...): +50MB RAM
         auto_enabling_integrations=False,
+        # v3 default sends IP, bodies (texts, login secret), unscrubbed locals
+        data_collection={
+            "user_info": False,
+            "http_bodies": [],
+            "stack_frame_variables": {"mode": "denylist"},
+        },
     )
 
 # Create FastAPI app
