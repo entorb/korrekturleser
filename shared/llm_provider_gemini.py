@@ -30,7 +30,10 @@ def get_gemini_client() -> Client:
     api_key = my_get_env("GEMINI_API_KEY")
     return genai.Client(
         api_key=api_key,
-        http_options=genai_types.HttpOptions(timeout=LLM_TIMEOUT_S * 1000),
+        # v1 rejects system_instruction (google-genai 3.x defaults to v1)
+        http_options=genai_types.HttpOptions(
+            api_version="v1beta", timeout=LLM_TIMEOUT_S * 1000
+        ),
     )
 
 
