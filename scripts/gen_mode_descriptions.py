@@ -1,8 +1,10 @@
 """
 Generate TypeScript mode descriptions from Python MODE_CONFIGS.
 
-This script extracts mode descriptions from shared/helper_ai.py and generates
+This script extracts mode descriptions from shared/mode_configs.py and generates
 a TypeScript file for the Vue.js frontend, ensuring a single source of truth.
+
+After changes run `biome format --fix vue_app/src/config/modes.ts`.
 """  # noqa: INP001
 
 import sys
@@ -33,15 +35,14 @@ def generate_typescript_file() -> str:
  * Mode configuration for text improvement
  *
  * AUTO-GENERATED - DO NOT EDIT MANUALLY
- * Generated from: shared/helper_ai.py
+ * Generated via scripts/gen_mode_descriptions.py from shared/mode_configs.py
  *
- * To regenerate: pnpm generate-api
  */
 
-import type {{ TextRequest }} from '@/api'
+import type {{ TextRequest }} from "@/api"
 
 /** All supported mode values */
-export type TextMode = TextRequest['mode']
+export type TextMode = TextRequest["mode"]
 
 /** All available mode values */
 const ALL_MODES: TextMode[] = [

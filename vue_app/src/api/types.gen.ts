@@ -100,6 +100,8 @@ export type TextRequest = {
     | "expand"
     | "translate_de"
     | "translate_en"
+    | "translate_platt"
+    | "translate_fraenk"
     | "factcheck"
     | "custom"
   /**
@@ -146,6 +148,8 @@ export type TextResponse = {
     | "expand"
     | "translate_de"
     | "translate_en"
+    | "translate_platt"
+    | "translate_fraenk"
     | "factcheck"
     | "custom"
   /**

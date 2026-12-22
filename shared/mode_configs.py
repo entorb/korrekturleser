@@ -24,7 +24,7 @@ _INSTRUCTION_TRANSLATE = """
 Input
 - Text
 Tasks
-- Übersetze den Text in Sprache: <LANG>
+- Übersetze den Text in <LANG>
 Output Format
 - plain Text, keine Markdown-Formatierung
 """
@@ -98,6 +98,16 @@ Output
         description="Übersetzen -> EN",
         instruction=_INSTRUCTION_TRANSLATE.replace("<LANG>", "Englisch", 1),
     ),
+    "translate_platt": ModeConfig(
+        description="Übersetzen -> Platt",
+        instruction=_INSTRUCTION_TRANSLATE.replace(
+            "<LANG>", "Hamburger Plattdeutsch", 1
+        ),
+    ),
+    "translate_fraenk": ModeConfig(
+        description="Übersetzen -> Fränkisch",
+        instruction=_INSTRUCTION_TRANSLATE.replace("<LANG>", "Fränkisch", 1),
+    ),
     "factcheck": ModeConfig(
         description="Faktencheck",
         instruction="""
@@ -129,6 +139,8 @@ TextMode = Literal[
     "expand",
     "translate_de",
     "translate_en",
+    "translate_platt",
+    "translate_fraenk",
     "factcheck",
     "custom",
 ]

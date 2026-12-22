@@ -2,12 +2,11 @@
  * Mode configuration for text improvement
  *
  * AUTO-GENERATED - DO NOT EDIT MANUALLY
- * Generated from: shared/helper_ai.py
+ * Generated via scripts/gen_mode_descriptions.py from shared/mode_configs.py
  *
- * To regenerate: pnpm generate-api
  */
 
-import type { TextRequest } from "@/api/index.ts"
+import type { TextRequest } from "@/api"
 
 /** All supported mode values */
 export type TextMode = TextRequest["mode"]
@@ -20,6 +19,8 @@ const ALL_MODES: TextMode[] = [
   "expand",
   "translate_de",
   "translate_en",
+  "translate_platt",
+  "translate_fraenk",
   "factcheck",
   "custom",
 ]
@@ -32,6 +33,8 @@ const MODE_DESCRIPTIONS: Record<TextMode, string> = {
   expand: "Stichwörter -> Text",
   translate_de: "Übersetzen -> DE",
   translate_en: "Übersetzen -> EN",
+  translate_platt: "Übersetzen -> Platt",
+  translate_fraenk: "Übersetzen -> Fränkisch",
   factcheck: "Faktencheck",
   custom: "Freitext Anweisung",
 }

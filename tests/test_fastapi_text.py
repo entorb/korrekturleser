@@ -280,6 +280,7 @@ class TestInputValidation:
             "expand",
             "translate_de",
             "translate_en",
+            "translate_platt",
         ],
     )
     def test_all_modes_work(
