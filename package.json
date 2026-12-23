@@ -1,0 +1,70 @@
+{
+  "name": "korrekturleser",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=26",
+    "pnpm": ">=12.15.0"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "pw:open": "playwright test --ui",
+    "pw:run": "playwright test",
+    "run": "vite build && vite preview"
+  },
+  "dependencies": {
+    "@quasar/extras": "^2.1.0",
+    "axios": "^1.22.0",
+    "diff": "^9.0.0",
+    "diff2html": "^3.8.16",
+    "marked": "^18.4.2",
+    "pinia": "^4.1.0",
+    "quasar": "^2.36.0",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.1",
+    "workbox-window": "^7.4.1"
+  },
+  "browserslist": [
+    "iOS >= 15",
+    "Safari >= 15",
+    "> 0.5%",
+    "not dead"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@hey-api/openapi-ts": "^0.99.0",
+    "@playwright/test": "^1.66.0",
+    "@quasar/vite-plugin": "^2.0.2",
+    "@tsconfig/node26": "^26.0.2",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "@vitejs/plugin-legacy": "^8.2.5",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/eslint-plugin": "^1.6.28",
+    "@vue/tsconfig": "^0.9.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vuejs-accessibility": "^2.6.3",
+    "globals": "^17.15.0",
+    "jiti": "^2.7.0",
+    "jsdom": "^31.3.0",
+    "knip": "^6.56.0",
+    "sass-embedded": "^1.109.0",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0",
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
+  }
+}

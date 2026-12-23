@@ -1,0 +1,17 @@
+---
+minimumReleaseAge: 10080 # 7 days (in minutes)
+minimumReleaseAgeExclude:
+  # TODO: remove after 5.12.26
+  - cross-spawn@7.1.0
+
+allowBuilds:
+  "@parcel/watcher": true
+  core-js: true
+  esbuild: true
+
+overrides:
+  js-yaml@>=4.0.0 <4.3.2: ^4.3.2
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
+  glob@>=9.0.0 <14.0.6: ^14.0.6
+  minimatch@>=7.0.0 <=11.0.7: ^11.0.8
+  semver@>=7.0.0 <7.8.6: ^7.8.6
