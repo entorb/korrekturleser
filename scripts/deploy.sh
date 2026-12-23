@@ -17,6 +17,7 @@ echo "### Config convert"
 uv run --no-build python scripts/config_convert.py
 
 echo "### Code checks"
+biome format --fix vue_app/src/config/modes.ts
 ./scripts/run_checks.sh
 
 echo "### E2E tests"
